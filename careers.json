@@ -1,0 +1,14 @@
+[
+  {"title":"Software Developer","keywords":["programming","math","logic","computers"],"brief":"Designs and builds software applications"},
+  {"title":"Civil Engineer","keywords":["math","design","construction","physics"],"brief":"Designs bridges, roads, and buildings"},
+  {"title":"Doctor","keywords":["biology","helping","science","detail"],"brief":"Provides medical care and helps patients"},
+  {"title":"Graphic Designer","keywords":["art","creativity","drawing","visual"],"brief":"Creates visuals for print and digital media"},
+  {"title":"Teacher","keywords":["helping","communication","subjects","mentoring"],"brief":"Guides students in learning"},
+  {"title":"Accountant","keywords":["numbers","finance","detail","math"],"brief":"Manages money and financial records"},
+  {"title":"Journalist","keywords":["writing","research","curiosity","story"],"brief":"Investigates and reports news"},
+  {"title":"Agricultural Scientist","keywords":["biology","farming","research","environment"],"brief":"Improves crops and farming techniques"},
+  {"title":"Entrepreneur","keywords":["business","leadership","risk","creativity"],"brief":"Starts and grows businesses"},
+  {"title":"Lawyer","keywords":["law","debate","justice","writing"],"brief":"Represents clients and interprets the law"},
+  {"title":"Nurse","keywords":["helping","health","care","biology"],"brief":"Cares for patients and supports doctors"},
+  {"title":"Data Analyst","keywords":["math","computers","numbers","logic"],"brief":"Finds patterns in data to solve problems"}
+]
